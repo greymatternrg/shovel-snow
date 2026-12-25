@@ -1,0 +1,20 @@
+{
+  "name": "shovel-snow",
+  "displayName": "Shovel Snow",
+  "version": "1.0.0",
+  "description": "Falling snow behind the chat in the Claude desktop app. It piles up on the message box until you shovel it off with the mouse.",
+  "author": {
+    "name": "greymatternrg",
+    "url": "https://github.com/greymatternrg"
+  },
+  "license": "MIT",
+  "keywords": [
+    "snow",
+    "winter",
+    "theme",
+    "backdrop",
+    "desktop"
+  ],
+  "homepage": "https://github.com/greymatternrg/shovel-snow",
+  "repository": "https://github.com/greymatternrg/shovel-snow"
+}

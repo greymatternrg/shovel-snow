@@ -1,0 +1,14 @@
+{
+  "name": "shovel-snow",
+  "description": "Falling snow for the Claude desktop app",
+  "owner": {
+    "name": "greymatternrg"
+  },
+  "plugins": [
+    {
+      "name": "shovel-snow",
+      "source": "./",
+      "description": "Falling snow behind the chat that piles up on the message box until you shovel it off."
+    }
+  ]
+}
